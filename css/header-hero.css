@@ -1,0 +1,237 @@
+/* Header */
+
+.header {
+	margin: 0 auto;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	padding: 16px 0 0 0;
+}
+
+.header .container {
+	position: relative;
+	justify-content: center;
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+	max-width: 1200px;
+}
+
+.header__top {
+	display: flex;
+	justify-content: space-between;
+	align-items: start;
+	gap: 20px;
+}
+
+.header__address {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	background-color: var(--color-blue);
+	color: var(--color-white);
+	padding: 5px 20px 5px 10px;
+	border-radius: var(--radius);
+	font-size: var(--fs-body);
+	text-decoration: none;
+	max-width: 380px;
+	margin-top: 8px;
+}
+
+.header__address img {
+	width: 44px;
+	height: 44px;
+	flex-shrink: 0;
+	filter: brightness(0) invert(1);
+}
+
+.logo {
+	width: 105px;
+	height: 105px;
+	flex-shrink: 0;
+	background-color: var(--color-white);
+	border-radius: 100%;
+	border: 5px solid var(--color-white);
+}
+.logo2 {
+	display: none;
+}
+
+.logo img {
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.header__right-group {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.header__phone {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	background-color: var(--color-blue);
+	color: var(--color-white);
+	padding: 5px 20px 5px 10px;
+	border-radius: var(--radius);
+	font-size: var(--fs-body);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.header__phone img {
+	width: 44px;
+	height: 44px;
+	flex-shrink: 0;
+	filter: brightness(0) invert(1);
+}
+
+.burger {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.burger img {
+	width: 55px;
+	height: 55px;
+}
+
+/* Hero */
+.hero {
+	padding-top: 50px;
+	position: relative;
+	background-image: url(../png/photo_background.webp);
+	background-size: cover;
+	background-position: center;
+	min-height: 577px;
+	display: flex;
+	align-items: center;
+	bottom: 120px;
+	overflow: hidden;
+}
+.hero__overlay {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(
+		100deg,
+		rgba(10, 54, 102, 0.88) 0%,
+		rgba(18, 80, 143, 0.55) 22%,
+		rgba(18, 80, 143, 0.12) 72%,
+		transparent 100%
+	);
+	pointer-events: none;
+	z-index: 0;
+}
+
+.hero__container {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	gap: 24px;
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+.hero__info {
+	background: var(--color-blue);
+	color: var(--color-white);
+	padding: 40px 48px;
+	border-radius: var(--radius-deco) var(--radius) var(--radius) var(--radius);
+	max-width: 650px;
+	width: 100%;
+	box-shadow: 0 12px 40px rgba(10, 36, 66, 0.35);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.hero__badge {
+	display: inline-flex;
+	align-items: center;
+	align-self: flex-start;
+	margin-bottom: 20px;
+	padding: 6px 16px;
+	font-size: var(--fs-small);
+	font-weight: 500;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	color: var(--color-white);
+	background: rgba(255, 255, 255, 0.12);
+	border: 1px solid rgba(255, 255, 255, 0.28);
+	border-radius: var(--radius);
+}
+.hero__title {
+	font-size: var(--fs-h1);
+	line-height: 1.15;
+	margin: 0 0 36px;
+	font-weight: 700;
+	min-width: 534px;
+}
+.hero__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.hero__actions .btn--white {
+	min-width: 160px;
+}
+
+.hero__schedule {
+	flex-shrink: 0;
+	background: var(--color-bg);
+	padding: 12px 16px;
+	border-radius: var(--radius);
+	box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+	border: 1px solid var(--color-border);
+}
+
+.hero__schedule img {
+	display: block;
+	width: auto;
+	max-width: 280px;
+	height: auto;
+}
+
+/* Якоря */
+.anchors {
+	position: relative;
+	bottom: 45px;
+}
+
+.anchors__wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: center;
+}
+
+.anchor-btn {
+	text-decoration: none;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: var(--color-white);
+	color: var(--color-text);
+	margin: 7px;
+	padding: 7px;
+	border-radius: var(--radius);
+	font-size: var(--fs-body);
+	min-width: 171px;
+	min-height: 48px;
+}
+
+.anchor-btn:hover {
+	background: var(--color-blue);
+	color: var(--color-white);
+}

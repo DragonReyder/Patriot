@@ -1,0 +1,29 @@
+:root {
+    --site-max-width: 1920px;
+    /* Цвета */
+    --color-red: #C23338;
+    --color-blue: #12508F;
+    --color-dark-blue: #0A3666;
+    --color-light-blue: #4C759D;
+    --color-bg: #F3F7FB;
+    --color-text: #1A232C;
+    --color-white: #FFFFFF;
+    --color-border: #e0e6ed;
+    
+    /* Шрифты */
+    --font-main: 'Roboto', sans-serif;
+
+    /* Типографика */
+    --fs-h1: 50px;
+    --fs-h2: 48px;
+    --fs-h3: 32px;
+    --fs-body: 20px;
+    --fs-small: 14px;
+
+    /* Размеры */
+    --content-width: 1200px;
+    --gutter: 24px;
+    --gutter-block: 74px;
+    --radius: 10px;
+    --radius-deco: 30px;
+}

@@ -1,0 +1,203 @@
+{
+  "promotions":[
+    {
+      "id": "promo1",
+      "title": "Скидка всем",
+      "image": "./png/Promo/slide1.webp",
+      "description": "Скидка в 5% предоставляется:\n• Многодетным семьям\n• Пенсионерам\n• Инвалидам\n• Участникам ВОВ\n• Участникам СВО и их семьям\n\n*Скидка действует при предоставлении подтверждающего документа\n*Скидка не действует для юридических лиц\n*При предоставлении скидки, бонусные карты не применяются\n\nСкидки не распространяются:\n• На товары участвующие в других акциях\n• На уценённый товар\n• На товар участвующий в распродаже"
+    },
+    {
+      "id": "promo2",
+      "title": "Спецпредложение",
+      "image": "./png/Promo/slide2.webp",
+      "description": "Только у нас, при покупке моторного масла и фильтра замена бесплатно"
+    },
+    {
+      "id": "promo3",
+      "title": "Акция “Счастливый купон”",
+      "image": "./png/Promo/slide3.webp",
+      "description": "Используйте купоны, чтобы получить 50, 100, 200, 300 рублей на покупку в нашем магазине. <br> \n • Первый этап: Используете 4 купона \n Сертификат на 300 рублей. \n • Второй этап: Используете следующие 4 купона \n Сертификат на 400 рублей.\n • Третий этап: Используете еще 4 купона \n Сертификат на 500 рублей. "
+    }
+  ]
+,
+  "categories":[
+    {
+      "id": "akb",
+      "name": "АКБ",
+      "image": "./png/Categories/akb.webp",
+      "products":[
+        {
+          "id": "akb_001",
+          "name": "Аккумуляторы",
+          "price": 7700,
+          "description": "Мощные аккумуляторы",
+          "image": "./png/Popular/akb_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "gaz_uaz",
+      "name": "ГАЗ, УАЗ",
+      "image": "./png/Categories/gaz_uaz.webp",
+      "products":[
+        {
+          "id": "gaz_001",
+          "name": "Амортизаторы",
+          "price": 1540,
+          "description": "Надежные амортизаторы",
+          "image": "./png/Popular/gaz_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        },
+        {
+          "id": "gaz_002",
+          "name": "Валы карданные",
+          "price": 8000,
+          "description": "Карданные валы",
+          "image": "./png/Popular/gaz_002.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        },
+        {
+          "id": "gaz_003",
+          "name": "Валы карданные 2",
+          "price": 8000,
+          "description": "Карданные валы",
+          "image": "./png/Popular/gaz_002.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": false
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Инструменты",
+      "image": "./png/Categories/tools.webp",
+      "products":[
+        
+      ]
+    },
+    {
+      "id": "metiz",
+      "name": "Метизы",
+      "image": "./png/Categories/metiz.webp",
+      "products":[
+      ]
+    },
+    {
+      "id": "coolant",
+      "name": "Охлаждающая жидкость",
+      "image": "./png/Categories/coolant.webp",
+      "products":[
+        {
+          "id": "cool_001",
+          "name": "Антифриз",
+          "price": 270,
+          "description": "Охлаждающая жидкость",
+          "image": "./png/Popular/cool_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "rti",
+      "name": "РТИ",
+      "image": "./png/Categories/rti.webp",
+      "products":[
+      ]
+    },
+    {
+      "id": "smazki",
+      "name": "Смазки",
+      "image": "./png/Categories/smazki.webp",
+      "products":[
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "Фильтра",
+      "image": "./png/Categories/filters.webp",
+      "products":[
+        {
+          "id": "filt_001",
+          "name": "Фильтра воздушные",
+          "price": 380,
+          "description": "Воздушные фильтры",
+          "image": "./png/Popular/filt_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        },
+        {
+          "id": "filt_002",
+          "name": "Фильтра масляные",
+          "price": 270,
+          "description": "Масляные фильтры",
+          "image": "./png/Popular/filt_002.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "electric",
+      "name": "Электрика",
+      "image": "./png/Categories/electric.webp",
+      "products":[
+      ]
+    },
+    {
+      "id": "accessories",
+      "name": "Сопутствующие товары",
+      "image": "./png/Categories/accessories.webp",
+      "products":[
+        {
+          "id": "acc_001",
+          "name": "Стёкла лобовые",
+          "price": 5075,
+          "description": "Лобовые стекла",
+          "image": "./png/Popular/acc_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        },
+        {
+          "id": "acc_002",
+          "name": "Щётки стеклоочистителя",
+          "price": 265,
+          "description": "Щетки стеклоочистителя",
+          "image": "./png/Popular/acc_002.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "oils",
+      "name": "Моторные и трансмисионные масла",
+      "image": "./png/Categories/oils.webp",
+      "products": [
+        {
+          "id": "oil_001",
+          "name": "Масло Лукойл",
+          "price": 550,
+          "description": "Моторное масло",
+          "image": "./png/Popular/oil_001.webp",
+          "inStock": true,
+          "isService": false,
+          "isPopular": true
+        }
+      ]
+    }
+  ]
+}

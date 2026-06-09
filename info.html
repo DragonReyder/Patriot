@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Информация</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="icon" type="image/svg+xml" href="./svg/Favicon.svg" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<!-- Кнопка "Наверх" -->
+		<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Наверх">
+			<img src="./svg/icons/Вверх.svg" />
+		</button>
+		<header class="header">
+			<div class="container header__container">
+				<div class="header__top">
+					<a href="#map" class="header__address">
+						<img src="svg/icons/На карте.svg" alt="На карте" />
+						<span
+							>Томская обл., г. Стрежевой, ул. Ермакова, д. 15, строение
+							4А</span
+						>
+					</a>
+					<a href="index.html" class="logo">
+						<img src="svg/Logo.svg" alt="Патриот" />
+					</a>
+					<a href="index.html" class="logo2">
+						<img src="./svg/Logo2.svg" alt="Логотип магазина Патриот" />
+					</a>
+					<div class="header__right-group">
+						<a href="tel:+79996203555" class="header__phone">
+							<img src="svg/icons/Телефон.svg" alt="Телефон" />
+							<span>+7 (999) 620-35-55</span>
+						</a>
+						<button
+							class="burger"
+							aria-expanded="false"
+							aria-label="Открыть меню"
+						>
+							<img src="svg/icons/Меню.svg" alt="Меню" />
+						</button>
+					</div>
+				</div>
+				<nav class="nav">
+					<ul class="nav__list">
+						<li class="nav__list-li">
+							<div class="nav__list-div nav__list-phone">
+								<img class="nav__list-img" src="./svg/icons/Телефон.svg" />
+								<p class="nav__list-text">+7 (999) 620-35-55</p>
+							</div>
+							<div class="nav__list-div nav__list-address">
+								<img class="nav__list-img" src="./svg/icons/На карте.svg" />
+								<p class="nav__list-text">
+									Томская обл., г. Стрежевой, ул. Ермакова, д. 15, строение 4А
+								</p>
+							</div>
+						</li>
+						<li><a href="index.html">Главная</a></li>
+						<li><a href="index.html#promotions">Акции</a></li>
+						<li><a href="index.html#categories">Категории</a></li>
+						<li><a href="info.html">Информация</a></li>
+						<li><a href="index.html#sto">СТО</a></li>
+						<li><a href="index.html#order">Под заказ</a></li>
+						<li><a href="index.html#map">Контакты</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<div class="container info-header__container">
+			<div class="breadcrumbs">
+				<a href="index.html">Главная</a> <span class="separator">|</span>
+				<span class="current">Информация</span>
+			</div>
+			<section class="anchors anchors-info">
+				<div class="container anchors__wrapper">
+					<a href="info.html#delivery" class="anchor-btn">Доставка</a>
+					<a href="info.html#payment" class="anchor-btn">Оплата</a>
+					<a href="info.html#return" class="anchor-btn">Возврат</a>
+				</div>
+			</section>
+		</div>
+
+		<main class="main">
+			<!-- О компании -->
+			<div class="container">
+				<section class="about-section section">
+					<div class="about-card">
+						<h2 class="about-title">О компании</h2>
+						<div class="text-body">
+							<p class="text-body-p">
+								Автокомплекс «Патриот» осуществляет продажу деталей, узлов и
+								расходных материалов для автомобилей с апреля 2022 года.
+								Ассортимент включает более 10000 наименований продукции,
+								прошедших проверку соответствия установленным стандартам
+								качества и техническим регламентам.
+							</p>
+							<p class="text-body-p">
+								Автокомплекс «Патриот» интегрирован в ГИС МТ «Честный ЗНАК». С
+								марта 2024 года автокомплекс «Патриот» выполняет полный спектр
+								услуг по техническому обслуживанию, диагностике и ремонту
+								легкового и коммерческого транспорта.
+							</p>
+							<p class="text-body-p">
+								Современное оборудование, собственный склад запчастей с
+								маркировкой «Честный ЗНАК» и квалифицированные мастера
+								гарантируют надежность каждого ремонта.
+							</p>
+							<p class="text-body-p">
+								Заключаем официальные договоры с организациями и предоставляем
+								полный пакет закрывающих документов по ЭДО, работаем с НДС.
+							</p>
+
+							<h4 class="text-body-h4">Перечень услуг:</h4>
+							<ol class="text-body-ol">
+								<li class="text-body-li">
+									Техническое обслуживание (замена масел, фильтров, свечей)
+								</li>
+								<li class="text-body-li">
+									Замена технологических жидкостей (тормозной, охлаждающей, ГУР)
+								</li>
+								<li class="text-body-li">
+									Компьютерная и инструментальная диагностика автомобиля
+								</li>
+								<li class="text-body-li">
+									Чтение и сброс ошибок электронных блоков управления (ЭБУ)
+								</li>
+								<li class="text-body-li">
+									Диагностика подвески, тормозной и выхлопной систем
+								</li>
+								<li class="text-body-li">
+									Ремонт подвески (замена амортизаторов, сайлентблоков, рычагов,
+									шаровых опор)
+								</li>
+								<li class="text-body-li">
+									Ремонт тормозной системы (замена дисков, колодок, суппортов,
+									магистралей)
+								</li>
+								<li class="text-body-li">
+									Ремонт узлов и агрегатов. Обслуживание и ремонт трансмиссии
+								</li>
+								<li class="text-body-li">
+									Ремонт рулевого управления (рулевых реек, тяг, наконечников)
+								</li>
+								<li class="text-body-li">Шиномонтаж и балансировка колес</li>
+								<li class="text-body-li">
+									Профессиональная замена стекла фары
+								</li>
+							</ol>
+
+							<h4 class="text-body-h4">
+								Принимаем коммерческий транспорт вне общей очереди!
+							</h4>
+						</div>
+					</div>
+				</section>
+			</div>
+
+			<!-- Доставка -->
+			<section class="section delivery-section" id="delivery">
+				<div class="container">
+					<h2 class="section__title delivery-section__title">Доставка</h2>
+					<div class="delivery-grid">
+						<div class="delivery-row">
+							<div class="delivery-header">1. Оформление запроса</div>
+							<div class="delivery-cell">
+								Подача заявки через форму обратной связи или по телефону
+							</div>
+							<div class="delivery-cell">
+								Обработка обращения — не более 2 часов в рабочее время
+							</div>
+						</div>
+						<div class="delivery-row">
+							<div class="delivery-header">2. Согласование параметров</div>
+							<div class="delivery-cell">
+								Утверждение технических характеристик продукции и расчёт
+								итоговой стоимости
+							</div>
+							<div class="delivery-cell">
+								Внесение предоплаты в размере 50% от суммы заказа
+							</div>
+						</div>
+						<div class="delivery-row">
+							<div class="delivery-header">3. Исполнение заказа</div>
+							<div class="delivery-cell">
+								Производство или поставка продукции, контроль качества и
+								отгрузка
+							</div>
+							<div class="delivery-cell">
+								Срок выполнения — от 10 до 30 рабочих дней в зависимости от
+								категории
+							</div>
+						</div>
+					</div>
+
+					<!-- Форма заказа -->
+					<form id="infoOrderForm" class="info-form">
+						<div class="form-group input-wrapper">
+							<label class="form-label" for="infoSearch">Выбор детали:</label>
+							<input
+								type="search"
+								id="infoSearch"
+								placeholder="Начните вводить название детали"
+								autocomplete="off"
+							/>
+							<!-- Кнопка поиска (лупа) -->
+							<button type="button" class="search-btn" title="Поиск">
+								<img src="./svg/icons/Поиск.svg" />
+							</button>
+							<!-- Выпадающий список результатов -->
+							<ul id="search-results" class="search-results-list"></ul>
+						</div>
+						<div class="form-group">
+							<label class="form-label" for="infoName">ФИО:</label>
+							<input type="text" id="infoName" placeholder="ФИО" required />
+						</div>
+
+						<div class="input-row">
+							<div class="form-group2">
+								<label class="form-label" for="infoEmail">Почта:</label>
+								<input
+									type="email"
+									id="infoEmail"
+									placeholder="Почта"
+									required
+								/>
+							</div>
+							<div class="form-group2">
+								<label class="form-label" for="infoPhone"
+									>Номер телефона:</label
+								>
+								<input
+									type="tel"
+									id="infoPhone"
+									placeholder="Номер телефона"
+									required
+								/>
+							</div>
+						</div>
+						<button type="submit" class="btn btn--main">
+							Свяжитесь со мной
+						</button>
+					</form>
+				</div>
+			</section>
+
+			<!-- Оплата -->
+			<section class="section payment-section" id="payment">
+				<div class="container">
+					<h2 class="section__title payment__title">Способы оплаты</h2>
+					<p class="payment-disclaimer">
+						Данные карт не сохраняются на серверах магазина и передаются
+						напрямую в платёжную систему.<br />
+						Возврат средств осуществляется в срок от 3 до 10 рабочих дней на
+						реквизиты, с которых была произведена оплата.
+					</p>
+					<div class="payment-icons-wrapper">
+						<div class="payment-icons" id="paymentIconsTrack">
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого.svg" alt="МИР" />
+							</div>
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого-1.svg" alt="VISA" />
+							</div>
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого-2.svg" alt="Mastercard" />
+							</div>
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого-3.svg" alt="SBP Pay" />
+							</div>
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого-4.svg" alt="Наличные" />
+							</div>
+							<div class="pay-icon">
+								<img src="./svg/pay/Лого-5.svg" alt="QR" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Возврат -->
+			<section class="section return-section" id="return">
+				<div class="container">
+					<h2 class="section__title return__title">
+						Что делать, если не устроило качество товара?
+					</h2>
+					<div class="return-steps">
+						<div class="return-step">
+							<img src="svg/Back.svg" alt="Документ" class="return-icon" />
+							<p>
+								Направьте заявление на электронный адрес магазина или позвоните
+								по номеру
+							</p>
+						</div>
+						<div class="return-step">
+							<img src="svg/Back1.svg" alt="Коробка" class="return-icon" />
+							<p>Доставьте в пункт выдачи в оригинальной упаковке</p>
+						</div>
+						<div class="return-step">
+							<img src="svg/Back2.svg" alt="Щит" class="return-icon" />
+							<p>
+								После проверки товара денежные средства возвращаются на
+								реквизиты оплаты в срок от 3 до 10 рабочих дней.
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Верхняя часть футера (Подписка) -->
+		<section class="footer__subscribe">
+			<div class="container">
+				<form class="subscribe-form" id="subscribeForm">
+					<span class="subscribe-text">Подписывайтесь на нашу рассылку:</span>
+					<input type="email" placeholder="Email" required />
+					<button type="submit" class="btn btn--outline">Подписаться</button>
+				</form>
+			</div>
+		</section>
+
+		<!-- Основной футер -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__main">
+					<!-- Колонка 1: Лого и контакты -->
+					<div class="footer__col footer__col--brand">
+						<div class="footer__logo">
+							<img src="svg/Logo2.svg" alt="Патриот" />
+						</div>
+						<div class="footer__contact-box">
+							<a href="tel:+7999620-35-55" class="footer__contact-item">
+								<img
+									src="svg/icons/Телефон.svg"
+									alt="Phone"
+									style="filter: brightness(0) invert(1)"
+								/>
+								<span>+7 (999) 620-35-55</span>
+							</a>
+							<a
+								href="mailto:spavangard12@mail.ru"
+								class="footer__contact-item"
+							>
+								<img
+									src="svg/icons/Почта.svg"
+									alt="Email"
+									style="filter: brightness(0) invert(1)"
+								/>
+								<span>spavangard12@mail.ru</span>
+							</a>
+						</div>
+					</div>
+
+					<!-- Колонка 2: Ссылки (Главная) -->
+					<div class="footer__col__box">
+						<div class="footer__col footer__col--links">
+							<a href="index.html#promotions">Акции</a>
+							<a href="index.html#bestsellers">Популярное</a>
+							<a href="index.html#categories">Категории</a>
+							<a href="index.html#sto">СТО</a>
+							<a href="index.html#order">Под заказ</a>
+							<a href="index.html#map">Карта</a>
+						</div>
+
+						<!-- Колонка 3: Ссылки (Информация) -->
+						<div class="footer__col footer__col--info">
+							<a href="info.html">О компании</a>
+							<a href="#delivery">Доставка</a>
+							<a href="#payment">Оплата</a>
+							<a href="#return">Возврат</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Копирайт -->
+			<div class="footer__copyright">
+				<p>© 2026 Магазин автозапчастей «Патриот». Все права защищены.</p>
+				<p>
+					Воспроизведение материалов сайта допускается только при наличии
+					письменного согласия правообладателя.
+				</p>
+				<div class="legal-links">
+					<a href="#">Политика конфиденциальности</a> |
+					<a href="#">Пользовательское соглашение</a> |
+					<a href="#">Публичная оферта</a>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Модалки-->
+		<div class="modal" id="modal-success">
+			<div class="modal__content modal__success-content">
+				<button class="modal__close modal__close-success" aria-label="Закрыть">
+					<img src="./svg/icons/Закрыть.svg" />
+				</button>
+				<div class="success-wrapper">
+					<p class="success-text-regular">Спасибо за то, что выбрали нас,</p>
+					<h3 class="success-text-bold">Скоро мы с вами свяжемся!</h3>
+					<div class="success-wrapper-text">
+						<p class="success-text-small">С уважением,</p>
+						<img class="success-img" src="./svg/Logo2.svg" />
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>

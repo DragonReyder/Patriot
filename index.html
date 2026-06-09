@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Автокомплекс «Патриот»</title>
+		<link rel="icon" type="image/svg+xml" href="./svg/Favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Кнопка "Наверх" -->
+		<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Наверх">
+			<img src="./svg/icons/Вверх.svg" />
+		</button>
+		<!-- Хедер -->
+		<header class="header">
+			<div class="container header__container">
+				<!-- Верхняя строка -->
+				<div class="header__top">
+					<a href="#" class="header__address">
+						<img src="./svg/icons/На карте.svg" alt="Иконка адреса" />
+						<span
+							>Томская обл., г. Стрежевой, ул. Ермакова, д. 15, строение
+							4А</span
+						>
+					</a>
+					<a href="index.html" class="logo">
+						<img src="./svg/Logo.svg" alt="Логотип магазина Патриот" />
+					</a>
+					<a href="index.html" class="logo2">
+						<img src="./svg/Logo2.svg" alt="Логотип магазина Патриот" />
+					</a>
+					<div class="header__right-group">
+						<a href="tel:+79996203555" class="header__phone">
+							<img src="./svg/icons/Телефон.svg" alt="Иконка телефона" />
+							<span>+7 (999) 620-35-55</span>
+						</a>
+						<button
+							class="burger"
+							aria-label="Открыть меню"
+							aria-expanded="false"
+						>
+							<img src="./svg/icons/Меню.svg" alt="Меню" />
+						</button>
+					</div>
+				</div>
+				<nav class="nav">
+				<ul class="nav__list">
+					<li class="nav__list-li">
+						<div class="nav__list-div nav__list-phone">
+							<img class="nav__list-img" src="./svg/icons/Телефон.svg" />
+							<p class="nav__list-text">+7 (999) 620-35-55</p>
+						</div>
+						<div class="nav__list-div nav__list-address">
+							<img class="nav__list-img" src="./svg/icons/На карте.svg" />
+							<p class="nav__list-text">
+								Томская обл., г. Стрежевой, ул. Ермакова, д. 15, строение 4А
+							</p>
+						</div>
+					</li>
+					<li><a href="info.html">О компании</a></li>
+					<li><a href="info.html#delivery">Доставка</a></li>
+					<li><a href="info.html#payment">Оплата</a></li>
+					<li><a href="info.html#return">Возврат</a></li>
+				</ul>
+				</nav>
+			</div>
+		</header>
+		<!-- Hero -->
+		<section class="hero">
+			<div class="hero__overlay" aria-hidden="true"></div>
+			<div class="container hero__container">
+				<div class="hero__info">
+					<span class="hero__badge">Автокомплекс в Стрежевом</span>
+					<h1 class="hero__title">
+						Патриот, автозапчасти<br />в наличии и под заказ
+					</h1>
+					<div class="hero__actions">
+						<button class="btn--white" data-modal-target="modal-category">
+							<span>Выбрать деталь</span>
+						</button>
+					</div>
+				</div>
+				<!-- Режим работы -->
+				<div class="hero__schedule">
+					<img src="./svg/Режим_работы.svg" alt="Режим работы магазина" />
+				</div>
+			</div>
+		</section>
+
+		<main class="main">
+			<!-- Якоря -->
+			<section class="anchors">
+				<div class="container anchors__wrapper">
+					<a href="#promotions" class="anchor-btn">Акции</a>
+					<a href="#bestsellers" class="anchor-btn">Популярное</a>
+					<a href="#categories" class="anchor-btn">Категории</a>
+					<a href="#sto" class="anchor-btn">СТО</a>
+					<a href="#order" class="anchor-btn">Под заказ</a>
+					<a href="#map" class="anchor-btn">Карта</a>
+				</div>
+			</section>
+
+			<!-- Популярное (Лента) -->
+			<section id="bestsellers" class="section bestsellers-section">
+				<div class="container">
+					<h2 class="section__title">Покупают чаще всего</h2>
+				</div>
+				<div class="ticker-wrapper">
+					<div class="ticker__track" id="tickerTrack">
+						<!-- Рендерится через JS -->
+					</div>
+				</div>
+			</section>
+
+			<!-- Категории -->
+			<div class="container">
+				<section id="categories" class="section categories-section">
+					<div class="categories__wrapper">
+						<h2 class="section__title">Категории</h2>
+						<div class="categories__grid" id="categoriesGrid">
+							<!-- Категории рендерятся через JS -->
+						</div>
+						<button
+							id="toggleCategories"
+							class="categories__toggle">
+							<img class="arrow-down" src="./svg/icons/Стрелка вверх.svg" />
+							<img class="arrow-up" src="./svg/icons/Стрелка вниз.svg" />
+						</button>
+					</div>
+				</section>
+			</div>
+
+			<!-- Под заказ -->
+			<section class="section order-section" id="order">
+				<div class="container">
+					<div class="order__card">
+						<h2 class="order__title">
+							Нужны определенные детали? Свяжитесь с нами!
+						</h2>
+						<form id="orderForm" class="order__form">
+							<div class="form-group">
+								<label class="label-group" for="orderName">ФИО:</label>
+								<input
+									type="text"
+									id="orderName"
+									placeholder="Фамилия Имя"
+									required
+								/>
+							</div>
+							<div class="form-group">
+								<label class="label-group" for="orderPhone"
+									>Номер телефона:</label
+								>
+								<input
+									type="tel"
+									id="orderPhone"
+									placeholder="Номер телефона"
+									required
+								/>
+							</div>
+							<div class="order__actions">
+								<button type="submit" class="btn btn--main">
+									Продолжить заполнение
+								</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</section>
+
+						<!-- Секция Акции -->
+			<div class="container promotions-container">
+				<section class="section promotions-section" id="promotions">
+					<div class="container promotions-container2">
+					<h2 class="section__title">Акции</h2>
+					</div>
+					<div class="promotions__slider-wrapper">
+						<div class="slider__track" id="promoTrack">
+							<!-- Слайды будут здесь -->
+						</div>
+						<button class="slider__btn slider__btn--prev">
+							<img src="./svg/icons/Влево.svg" alt="Предыдущая" />
+						</button>
+						<button class="slider__btn slider__btn--next">
+							<img src="./svg/icons/Вправо.svg" alt="Следующая" />
+						</button>
+					</div>
+					<div class="slider__dots" id="sliderDots"></div>
+				</section>
+			</div>
+			
+			<!-- СТО -->
+			<div class="container">
+				<section id="sto" class="section sto-section">
+					<h2 class="section__title sto__title">
+						Станция технического обслуживания (СТО)
+					</h2>
+					<div class="sto__card">
+						<div class="sto__text">
+							<p class="sto__text__title">Описание:</p>
+							<p class="sto__text__main">
+								Сервисный центр магазина «Патриот» осуществляет
+								<span style="color: var(--color-blue)"
+									>техническое обслуживание, диагностику</span
+								>
+								и
+								<span style="color: var(--color-blue)">ремонт продукции</span>,
+								реализуемой в магазине.
+							</p>
+							<p class="sto__text__main">
+								Для записи на обслуживание используйте
+								<span style="color: var(--color-blue)"
+									>форму обратной связи</span
+								>
+								или обратитесь по
+								<span style="color: var(--color-blue)">телефону.</span>
+							</p>
+							<p class="sto__text__dop">
+								(Срок выполнения работ определяется после проведения диагностики
+								и согласовывается с заказчиком)
+							</p>
+						</div>
+						<div class="sto__content">
+							<div class="sto__image"></div>
+							<div class="sto__action">
+								<button class="btn btn--main" data-modal-target="modal-sto">
+									Записаться к нам
+								</button>
+							</div>
+						</div>
+					</div>
+				</section>
+			</div>
+
+			<!-- Преимущества -->
+			<section class="advantages-section">
+				<div class="container advantages__grid">
+					<div class="advantage-item">
+						<img src="./svg/Преимущество.svg" alt="Низкие цены" />
+					</div>
+					<div class="advantage-item">
+						<img src="./svg/Преимущество1.svg" alt="Частые акции" />
+					</div>
+					<div class="advantage-item">
+						<img src="./svg/Преимущество2.svg" alt="Разнообразие товаров" />
+					</div>
+				</div>
+			</section>
+
+			<!-- Карта -->
+			<div class="container map-container">
+				<section id="map" class="section map-section">
+					<div class="map__card">
+						<div class="map__info">
+							<h2 class="map__title">На карте</h2>
+							<p class="map__text">
+								Томская обл., г. Стрежевой, ул. Ермакова, д. 15, строение 4А
+							</p>
+							<div class="map__schedule">
+								<span>Режим работы:</span>
+								<p>
+									Пн-Пт: с 9⁰ до 18⁰<br />Сб: с 10⁰⁰ до 17⁰⁰<br />Вс: с 10⁰ до
+									15⁰⁰
+								</p>
+								<span>Без перерыва</span>
+							</div>
+						</div>
+						<div class="map__container">
+							<div id="yandex-map" style="position: relative; overflow: hidden">
+								<a
+									href="https://yandex.ru/maps/11352/strezgevoy/?utm_medium=mapframe&utm_source=maps"
+									style="
+										color: #eee;
+										font-size: 12px;
+										position: absolute;
+										top: 0px;
+									"
+									>Стрежевой</a
+								>
+								<a
+									href="https://yandex.ru/maps/11352/strezgevoy/house/ulitsa_yermakova_15s4a/Y04Ycw9gT0YAQFhqfXtzdXlnbA==/?ll=77.581528%2C60.724446&utm_medium=mapframe&utm_source=maps&z=18.46"
+									style="
+										color: #eee;
+										font-size: 12px;
+										position: absolute;
+										top: 14px;
+									"
+									>Улица Ермакова, 15с4А — Яндекс Карты</a
+								>
+								<iframe
+									src="https://yandex.ru/map-widget/v1/?ll=77.581528%2C60.724446&mode=whatshere&whatshere%5Bpoint%5D=77.580560%2C60.724550&whatshere%5Bzoom%5D=17&z=18.46"
+									width="100%"
+									height="100%"
+									frameborder="0"
+									allowfullscreen="true"
+									style="position: relative"
+								>
+								</iframe>
+							</div>
+						</div>
+					</div>
+				</section>
+			</div>
+		</main>
+
+		<!-- Верхняя часть футера (Подписка) -->
+		<section class="footer__subscribe">
+			<div class="container">
+				<form class="subscribe-form" id="subscribeForm">
+					<span class="subscribe-text">Подписывайтесь на нашу рассылку:</span>
+					<input type="email" placeholder="Email" required />
+					<button type="submit" class="btn btn--outline">Подписаться</button>
+				</form>
+			</div>
+		</section>
+
+		<!-- Основной футер -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__main">
+					<!-- Колонка 1: Лого и контакты -->
+					<div class="footer__col footer__col--brand">
+						<div class="footer__logo">
+							<img src="svg/Logo2.svg" alt="Патриот" />
+						</div>
+						<div class="footer__contact-box">
+							<a href="tel:+7999620-35-55" class="footer__contact-item">
+								<img
+									src="svg/icons/Телефон.svg"
+									alt="Phone"
+									style="filter: brightness(0) invert(1)"
+								/>
+								<span>+7 (999) 620-35-55</span>
+							</a>
+							<a
+								href="mailto:spavangard12@mail.ru"
+								class="footer__contact-item"
+							>
+								<img
+									src="svg/icons/Почта.svg"
+									alt="Email"
+									style="filter: brightness(0) invert(1)"
+								/>
+								<span>spavangard12@mail.ru</span>
+							</a>
+						</div>
+					</div>
+
+					<!-- Колонка 2: Ссылки (Главная) -->
+					<div class="footer__col__box">
+						<div class="footer__col footer__col--links">
+							<a href="#promotions">Акции</a>
+							<a href="#bestsellers">Популярное</a>
+							<a href="#categories">Категории</a>
+							<a href="#sto">СТО</a>
+							<a href="#order">Под заказ</a>
+							<a href="#map">Карта</a>
+						</div>
+
+						<!-- Колонка 3: Ссылки (Информация) -->
+						<div class="footer__col footer__col--info">
+							<a href="info.html">О компании</a>
+							<a href="info.html#delivery">Доставка</a>
+							<a href="info.html#payment">Оплата</a>
+							<a href="info.html#return">Возврат</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Копирайт -->
+			<div class="footer__copyright">
+				<p>© 2026 Магазин автозапчастей «Патриот». Все права защищены.</p>
+				<p>
+					Воспроизведение материалов сайта допускается только при наличии
+					письменного согласия правообладателя.
+				</p>
+				<div class="legal-links">
+					<a href="#">Политика конфиденциальности</a> |
+					<a href="#">Пользовательское соглашение</a> |
+					<a href="#">Публичная оферта</a>
+				</div>
+			</div>
+		</footer>
+
+		<!-- МОДАЛЬНЫЕ ОКНА -->
+
+		<!-- Модальное окно Акции -->
+		<div
+			class="modal"
+			id="modal-promo"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="promoModalTitle"
+			aria-describedby="promoModalDesc"
+			aria-hidden="true"
+		>
+			<div class="modal__content modal__promo-content">
+				<div class="modal__content-header">
+					<h3 class="promo-modal__title">Заголовок акции</h3>
+					<button class="modal__close" aria-label="Закрыть">
+						<img src="./svg/icons/Закрыть.svg" alt="Закрыть" />
+					</button>
+				</div>
+				<div class="promo-modal__image-wrapper"></div>
+				<div class="promo-modal__details">
+					<p>Описание акции</p>
+				</div>
+				<div class="promo-modal__nav">
+					<button class="promo-modal__btn promo-modal__btn--prev">
+						<img src="./svg/icons/Влево.svg" alt="Предыдущий" />
+					</button>
+					<button class="promo-modal__btn promo-modal__btn--next">
+						<img src="./svg/icons/Вправо.svg" alt="Следующий" />
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- Модальное окно категории -->
+		<div
+			id="modal-category"
+			class="modal"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="categoryModalTitle"
+			aria-describedby="categoryModalDesc"
+			aria-hidden="true"
+		>
+			<div class="modal__content modal__catalog-content">
+				<div class="modal-category-block">
+					<div class="catalog__title">Каталог</div>
+					<button class="modal__close">
+						<img src="./svg/icons/Закрыть.svg" />
+					</button>
+				</div>
+				<!-- Табы -->
+				<div id="catalogTabsNav" class="catalog__tabs"></div>
+				<!-- Сетка товаров -->
+				<div id="catalogGrid" class="catalog__grid"></div>
+				<!-- Кнопка заказа-->
+			</div>
+		</div>
+		<!-- Модальное окно СТО -->
+		<div
+			class="modal"
+			id="modal-sto"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="stoModalTitle"
+			aria-describedby="stoModalDesc"
+			aria-hidden="true"
+		>
+			<div class="modal__content modal__sto-content">
+				<div class="modal-sto-block">
+					<h3 class="sto-modal__title">Свяжитесь с нами, чтобы записаться</h3>
+					<button class="modal__close" aria-label="Закрыть">
+						<img src="./svg/icons/Закрыть.svg" />
+					</button>
+				</div>
+
+				<div class="sto-modal__socials">
+					<a
+						href="#"
+						class="social-link social-viber"
+						title="Viber"
+						aria-label="Написать в Viber"
+					>
+						<img src="./svg/socials/Viber_logo_2018_(without_text) 1.svg" />
+					</a>
+					<a
+						href="#"
+						class="social-link social-whatsapp"
+						title="WhatsApp"
+						aria-label="Написать в WhatsApp"
+					>
+						<img src="./svg/socials/Group.svg" />
+					</a>
+					<a
+						href="#"
+						class="social-link social-telegram"
+						title="Telegram"
+						aria-label="Написать в Telegram"
+					>
+						<img src="./svg/socials/Telegram_logo 1.svg" />
+					</a>
+					<a
+						href="#"
+						class="social-link social-vk"
+						title="VK"
+						aria-label="Написать в Максе"
+					>
+						<img src="./svg/socials/Логотип_MAX 1.svg" />
+					</a>
+				</div>
+
+				<div class="sto-modal__divider">или</div>
+
+				<form class="sto-modal__form" id="stoForm" novalidate>
+					<div class="form-row sto-form">
+						<div class="sto-form-group">
+							<label for="sto-name" class="form-label">ФИО:</label>
+							<input
+								type="text"
+								id="sto-name"
+								name="name"
+								required
+								class="sto-input"
+								placeholder="Фамилия Имя"
+							/>
+						</div>
+						<div class="sto-form-group">
+							<label for="sto-phone" class="form-label">Номер телефона:</label>
+							<input
+								type="tel"
+								id="sto-phone"
+								name="phone"
+								required
+								class="sto-input"
+								placeholder="+7 (000) 000-00-00"
+							/>
+						</div>
+					</div>
+					<button type="submit" class="btn btn--main sto-submit-btn">
+						Свяжитесь со мной
+					</button>
+				</form>
+			</div>
+		</div>
+
+		<!-- Модальное окно подтверждение -->
+		<div
+			class="modal modal-success"
+			id="modal-success"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="successModalTitle"
+			aria-describedby="successModalDesc"
+			aria-hidden="true"
+		>
+			<div class="modal__content modal__success-content">
+				<button class="modal__close modal__close-success" aria-label="Закрыть">
+					<img class="close" src="./svg/icons/Закрыть.svg" />
+				</button>
+				<div class="success-wrapper">
+					<p class="success-text-regular">Спасибо за то, что выбрали нас,</p>
+					<h3 class="success-text-bold">Скоро мы с вами свяжемся!</h3>
+					<div class="success-wrapper-text">
+						<p class="success-text-small">С уважением,</p>
+						<img class="success-img" src="./svg/Logo2.svg" />
+					</div>
+				</div>
+			</div>
+		</div>
+		<script src="script.js"></script>
+		<script
+			src="https://api-maps.yandex.ru/2.1/?apikey=ВАШ_API_KEY&lang=ru_RU"
+			type="text/javascript"
+		></script>
+	</body>
+</html>
